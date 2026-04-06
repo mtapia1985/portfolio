@@ -16,8 +16,9 @@ const jetbrainsMono = JetBrains_Mono({
 })
 
 export const metadata: Metadata = {
-  title: "Portfolio",
-  description: "Personal portfolio website",
+  title: "Mauricio Tapia — Senior Full Stack Developer",
+  description:
+    "Senior Full Stack Developer with 18+ years of experience building enterprise platforms with React, Angular, Node.js, TypeScript, and AWS serverless architectures.",
 }
 
 export default function RootLayout({

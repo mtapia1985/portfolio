@@ -4,7 +4,7 @@ export default function manifest(): MetadataRoute.Manifest {
   return {
     name: "Mauricio Tapia - Portfolio",
     short_name: "Mauricio Tapia",
-    description: "Full-stack developer specializing in Laravel, React, and Next.js",
+    description: "Senior Full Stack Developer with 18+ years of experience in React, Angular, Node.js, and AWS.",
     start_url: "/",
     display: "standalone",
     background_color: "#ffffff",
