@@ -18,7 +18,6 @@ import {
   ArrowRight,
   Code,
   Database,
-  FigmaIcon,
   Server,
   Smartphone,
   Terminal,
@@ -44,8 +43,8 @@ export default function Home() {
 
   const codeSnippets = [
     "const developer = 'Mauricio Tapia';",
-    "function buildAmazingApps() {",
-    "  return 'Laravel + React';",
+    "function buildEnterprisePlatforms() {",
+    "  return 'React + Node.js + AWS';",
     "}",
     "// Coffee.exe has stopped working",
     "git commit -m 'Another day, another bug fixed'",
@@ -251,7 +250,7 @@ export default function Home() {
               </Link>
             </Button>
             <Button variant="ghost" size="icon" className="rounded-full" asChild>
-              <Link href="https://www.linkedin.com/in/rupesh-bhandari-5977b525a" target="_blank" aria-label="LinkedIn">
+              <Link href="https://www.linkedin.com/in/mauricio-tapia-3445b520/" target="_blank" aria-label="LinkedIn">
                 <Linkedin className="h-4 w-4" />
               </Link>
             </Button>
@@ -417,8 +416,8 @@ export default function Home() {
                     animate={{ opacity: 1 }}
                     transition={{ delay: 0.8 }}
                   >
-                    Frontend Developer with 3+ years of experience in React Native, Expo, React, Tailwind CSS, and
-                    Laravel
+                    Senior Full Stack Developer with 18+ years of experience building enterprise platforms with React,
+                    Angular, Node.js, TypeScript, and AWS serverless architectures.
                   </motion.p>
                 </div>
 
@@ -477,7 +476,7 @@ export default function Home() {
                       asChild
                     >
                       <Link
-                        href="https://www.linkedin.com/in/rupesh-bhandari-5977b525a"
+                        href="https://www.linkedin.com/in/mauricio-tapia-3445b520/"
                         target="_blank"
                         aria-label="LinkedIn"
                       >
@@ -512,7 +511,7 @@ export default function Home() {
                       alt="Mauricio Tapia"
                       className="aspect-square overflow-hidden rounded-full object-cover object-center sm:w-full border-4 border-white dark:border-slate-900"
                       height="500"
-                      src="/images/rupesh-profile.jpeg"
+                      src="/images/profile.jpeg"
                       width="500"
                     />
                   </div>
@@ -600,9 +599,9 @@ export default function Home() {
                         whileInView={{ opacity: 1, y: 0 }}
                         transition={{ delay: 0.2 }}
                       >
-                        I'm a passionate full-stack developer with expertise in building modern web applications. With a
-                        strong foundation in both frontend and backend technologies, I create scalable, user-friendly
-                        solutions that solve real-world problems.
+                        Senior Full Stack Developer with over 18 years of experience and more than 10 years as a
+                        freelance entrepreneur delivering end-to-end software solutions across fintech, healthcare,
+                        real estate, logistics, and e-commerce.
                       </motion.p>
                       <motion.p
                         className="text-slate-700 dark:text-slate-300 leading-relaxed"
@@ -610,9 +609,9 @@ export default function Home() {
                         whileInView={{ opacity: 1, y: 0 }}
                         transition={{ delay: 0.4 }}
                       >
-                        My experience spans across various industries, where I've developed everything from e-commerce
-                        platforms to content management systems. I'm particularly interested in creating Progressive Web
-                        Applications that provide native-like experiences.
+                        I design systems around clean architecture, SOLID principles, and hexagonal architecture.
+                        Most recently at Findex, I built enterprise-grade workflow automation platforms with monorepo
+                        architectures spanning 22 applications and 50+ shared packages.
                       </motion.p>
                       <div className="pt-4">
                         <motion.h3
@@ -625,11 +624,11 @@ export default function Home() {
                         </motion.h3>
                         <ul className="space-y-2">
                           {[
-                            "Full-stack development with Laravel and React",
-                            "Progressive Web App expertise",
-                            "Database design and optimization",
-                            "UI/UX design collaboration",
-                            "API development and integration",
+                            "Full-stack with React, Angular & Node.js / TypeScript",
+                            "AWS serverless architecture (Lambda, CDK, EC2)",
+                            "Clean / Hexagonal architecture & SOLID principles",
+                            "Microservices and event-driven systems",
+                            "Technical leadership and end-to-end project ownership",
                           ].map((item, index) => (
                             <motion.li
                               key={index}
@@ -684,15 +683,15 @@ export default function Home() {
                     </span>
                   </h2>
                   <p className="text-slate-700 dark:text-slate-300 text-lg">
-                    With 3+ years of experience in web development, I've helped businesses of all sizes establish their
-                    online presence and streamline their operations.
+                    With 18+ years of experience, I've delivered solutions for clients across Spain, the US, Mexico,
+                    and Latin America — from startups to enterprise platforms.
                   </p>
                   <div className="grid grid-cols-2 gap-4">
                     {[
-                      { number: "3+", label: "Years Experience" },
-                      { number: "50+", label: "Projects Completed" },
-                      { number: "30+", label: "Happy Clients" },
-                      { number: "8+", label: "Technologies" },
+                      { number: "18+", label: "Years Experience" },
+                      { number: "50+", label: "Projects Delivered" },
+                      { number: "10+", label: "Years Freelancing" },
+                      { number: "6+", label: "Industries" },
                     ].map((stat, index) => (
                       <motion.div
                         key={index}
@@ -741,14 +740,14 @@ export default function Home() {
 
             <div className="grid grid-cols-2 md:grid-cols-4 gap-6 md:gap-8">
               {[
-                { title: "Laravel", icon: <Server className="h-8 w-8" />, color: "from-red-500 to-orange-500" },
-                { title: "Livewire", icon: <Code className="h-8 w-8" />, color: "from-pink-500 to-rose-500" },
-                { title: "React", icon: <Code className="h-8 w-8" />, color: "from-blue-500 to-cyan-500" },
-                { title: "MySQL", icon: <Database className="h-8 w-8" />, color: "from-blue-600 to-indigo-600" },
-                { title: "Next.js", icon: <Code className="h-8 w-8" />, color: "from-slate-700 to-slate-900" },
-                { title: "Figma", icon: <FigmaIcon className="h-8 w-8" />, color: "from-purple-500 to-violet-500" },
-                { title: "Postman", icon: <Server className="h-8 w-8" />, color: "from-orange-500 to-amber-500" },
-                { title: "PWA", icon: <Smartphone className="h-8 w-8" />, color: "from-emerald-500 to-teal-500" },
+                { title: "React / Next.js", icon: <Code className="h-8 w-8" />, color: "from-blue-500 to-cyan-500" },
+                { title: "Angular", icon: <Code className="h-8 w-8" />, color: "from-red-500 to-orange-500" },
+                { title: "Node.js", icon: <Server className="h-8 w-8" />, color: "from-green-500 to-emerald-500" },
+                { title: "TypeScript", icon: <Code className="h-8 w-8" />, color: "from-blue-600 to-indigo-600" },
+                { title: "AWS Lambda", icon: <Server className="h-8 w-8" />, color: "from-orange-500 to-amber-500" },
+                { title: "MongoDB", icon: <Database className="h-8 w-8" />, color: "from-green-600 to-teal-600" },
+                { title: "Docker", icon: <Terminal className="h-8 w-8" />, color: "from-slate-600 to-slate-800" },
+                { title: "React Native", icon: <Smartphone className="h-8 w-8" />, color: "from-purple-500 to-violet-500" },
               ].map((skill, index) => (
                 <motion.div
                   key={skill.title}
@@ -808,33 +807,49 @@ export default function Home() {
             <div className="grid gap-8 md:grid-cols-2 lg:grid-cols-3">
               {[
                 {
-                  title: "E-Commerce Platform",
+                  title: "Core Platform (BOS) — Findex",
                   description:
-                    "A full-featured online store built with Laravel and React, featuring product management, cart functionality, and secure checkout.",
-                  tags: ["Laravel", "React", "MySQL"],
+                    "Enterprise workflow automation platform with a visual drag-and-drop editor. Monorepo with 22 apps and 50 shared packages. Built four SPAs, four Micro-Frontends via Module Federation, and nine REST APIs deployed as AWS Lambda serverless functions.",
+                  tags: ["React 18", "Node.js", "AWS Lambda", "TypeScript", "Module Federation"],
                   image: "/placeholder.svg?height=300&width=500",
                 },
                 {
-                  title: "CMS Dashboard",
+                  title: "TaskX — Findex",
                   description:
-                    "Content management system with real-time updates using Livewire, allowing clients to manage their website content effortlessly.",
-                  tags: ["Laravel", "Livewire", "MySQL"],
+                    "TypeScript monorepo business process platform with serverless AWS backend and Angular frontend with React micro-frontends. Core company operational software for automating and delegating tasks.",
+                  tags: ["Angular", "TypeScript", "AWS", "Serverless", "Micro-Frontends"],
                   image: "/placeholder.svg?height=300&width=500",
                 },
                 {
-                  title: "Portfolio PWA",
+                  title: "Proyecto404 — Financial Analytics",
                   description:
-                    "Progressive Web App built with Next.js for optimal performance, featuring offline capabilities and home screen installation.",
-                  tags: ["Next.js", "PWA", "React"],
+                    "News kiosk platform focused on analytics and smart research for the financial sector, delivering real-time data insights and content aggregation.",
+                  tags: ["ReactJS", "Node.js"],
                   image: "/placeholder.svg?height=300&width=500",
+                  link: "https://www.proyecto404.com",
                 },
                 {
-                  title: "Al Zahra HR",
+                  title: "Chat Assistant — BaNorte",
                   description:
-                    "Al Zahra HR is a comprehensive HR management system designed to streamline human resources processes for Al Zahra Group.",
-                  tags: ["Laravel", "React", "Tailwind CSS"],
+                    "Conversational chat assistant integrated into the mobile and web applications of Banorte, one of Mexico's largest banks. Built for scale and reliability.",
+                  tags: ["ReactJS"],
                   image: "/placeholder.svg?height=300&width=500",
-                  link: "https://alzahrahr.com.np",
+                  link: "https://www.banorte.com",
+                },
+                {
+                  title: "ShowUnited — Artist Social Network",
+                  description:
+                    "Social network platform for artists and musicians featuring profiles, content sharing, and community features across web and mobile.",
+                  tags: ["ReactJS", "React Native", "Node.js"],
+                  image: "/placeholder.svg?height=300&width=500",
+                  link: "https://www.showunited.com",
+                },
+                {
+                  title: "GoGround — NCAA Transportation",
+                  description:
+                    "Logistics applications for NCAA championship transportation management, handling complex scheduling and routing for large-scale sports events.",
+                  tags: ["PHP 7"],
+                  image: "/placeholder.svg?height=300&width=500",
                 },
               ].map((project, index) => (
                 <motion.div
@@ -914,50 +929,71 @@ export default function Home() {
           </div>
         </section>
 
-        {/* Testimonials Section */}
+        {/* Industries Section */}
         <section className="py-20 md:py-32 bg-gradient-to-b from-slate-50 to-white dark:from-slate-950 dark:to-slate-900 relative">
           <div className="container px-4 md:px-6">
             <div className="text-center mb-12">
               <div className="inline-flex items-center px-3 py-1 rounded-full text-sm font-medium bg-purple-100 text-purple-800 dark:bg-purple-900/30 dark:text-purple-300 mb-4">
-                Client Feedback
+                Where I've Worked
               </div>
               <h2 className="text-3xl font-bold leading-tight md:text-4xl lg:text-5xl">
-                What People{" "}
+                Industry{" "}
                 <span className="text-transparent bg-clip-text bg-gradient-to-r from-purple-600 to-pink-600 dark:from-purple-500 dark:to-pink-500">
-                  Say
+                  Experience
                 </span>
               </h2>
               <p className="mt-4 text-lg text-slate-700 dark:text-slate-300 max-w-2xl mx-auto">
-                Don't just take my word for it. Here's what clients have to say about working with me.
+                18+ years delivering production software across diverse industries and geographies.
               </p>
             </div>
 
             <div className="grid gap-8 md:grid-cols-2 lg:grid-cols-3">
               {[
                 {
-                  name: "Sarah Johnson",
-                  role: "CEO, TechStart",
+                  name: "Fintech & Banking",
+                  role: "Findex · Proyecto404 · BaNorte",
                   content:
-                    "Rupesh delivered our e-commerce platform ahead of schedule and exceeded our expectations. His attention to detail and problem-solving skills are exceptional.",
-                  image: "/images/rupesh-profile.jpeg",
+                    "Built enterprise workflow automation platforms, financial analytics tools, and a chat assistant for one of Mexico's largest banks. Experience with compliance-grade systems at scale.",
+                  icon: "💳",
                 },
                 {
-                  name: "Michael Chen",
-                  role: "Marketing Director, GrowthLabs",
+                  name: "Healthcare",
+                  role: "Hardineros Systems / Fundasamin",
                   content:
-                    "Working with Rupesh was a pleasure. He understood our requirements perfectly and built a CMS that has significantly improved our content workflow.",
-                  image: "/images/rupesh-profile.jpeg",
+                    "Medical informatics solutions for hospitals (Otamendi, Trinidad, Cruce, Cullen). Development of the CESCAS monitoring system. Backend, frontend, and system integrations.",
+                  icon: "🏥",
                 },
                 {
-                  name: "Emily Rodriguez",
-                  role: "Founder, DesignHub",
+                  name: "Real Estate & Logistics",
+                  role: "A-Digital · GoGround · Tienda León",
                   content:
-                    "Rupesh's technical expertise combined with his understanding of design principles resulted in a website that not only looks great but performs exceptionally well.",
-                  image: "/images/rupesh-profile.jpeg",
+                    "Property management platforms, booking systems, and transport logistics applications. Including NCAA championship logistics for GoGround and multi-country real estate portals.",
+                  icon: "🏠",
                 },
-              ].map((testimonial, index) => (
+                {
+                  name: "Media & E-Commerce",
+                  role: "Garowe Online · Pounou · Bernat Petrus",
+                  content:
+                    "Online newspapers, e-commerce stores, and affiliate management panels. End-to-end development from architecture to deployment for clients across Europe and Latin America.",
+                  icon: "🛍️",
+                },
+                {
+                  name: "Social & Entertainment",
+                  role: "ShowUnited",
+                  content:
+                    "Social network for artists and musicians across web and mobile. Built with ReactJS, React Native, and Node.js — handling real-time feeds, profiles, and community features.",
+                  icon: "🎵",
+                },
+                {
+                  name: "Enterprise & Government",
+                  role: "Synapsis (ENDESA) · DeltaOrion · Avatarla",
+                  content:
+                    "SAP/ABAP development for ENDESA energy, REST API integrations for government tax systems, and web application development including Disney projects.",
+                  icon: "🏛️",
+                },
+              ].map((item, index) => (
                 <motion.div
-                  key={testimonial.name}
+                  key={item.name}
                   initial={{ opacity: 0, y: 20 }}
                   whileInView={{ opacity: 1, y: 0 }}
                   transition={{ duration: 0.5, delay: index * 0.1 }}
@@ -966,38 +1002,13 @@ export default function Home() {
                   <Card className="h-full border-0 shadow-lg bg-white dark:bg-slate-900">
                     <CardContent className="p-6">
                       <div className="flex items-center gap-4 mb-4">
-                        <div className="relative">
-                          <motion.div
-                            className="absolute inset-0 rounded-full bg-gradient-to-r from-purple-600 to-pink-600 blur-sm opacity-50"
-                            animate={{ rotate: 360 }}
-                            transition={{ duration: 8, repeat: Number.POSITIVE_INFINITY, ease: "linear" }}
-                          />
-                          <img
-                            src="/images/rupesh-profile.jpeg"
-                            alt={testimonial.name}
-                            className="relative w-12 h-12 rounded-full object-cover border-2 border-white dark:border-slate-900"
-                          />
-                        </div>
+                        <div className="text-3xl">{item.icon}</div>
                         <div>
-                          <h4 className="font-semibold">{testimonial.name}</h4>
-                          <p className="text-sm text-slate-600 dark:text-slate-400">{testimonial.role}</p>
+                          <h4 className="font-semibold">{item.name}</h4>
+                          <p className="text-sm text-slate-600 dark:text-slate-400">{item.role}</p>
                         </div>
                       </div>
-                      <div className="mb-4">
-                        {[1, 2, 3, 4, 5].map((star) => (
-                          <motion.span
-                            key={star}
-                            className="text-yellow-500"
-                            initial={{ opacity: 0, scale: 0 }}
-                            whileInView={{ opacity: 1, scale: 1 }}
-                            transition={{ delay: star * 0.1 }}
-                            whileHover={{ scale: 1.2 }}
-                          >
-                            ★
-                          </motion.span>
-                        ))}
-                      </div>
-                      <p className="text-slate-700 dark:text-slate-300 italic">"{testimonial.content}"</p>
+                      <p className="text-slate-700 dark:text-slate-300">{item.content}</p>
                     </CardContent>
                   </Card>
                 </motion.div>
@@ -1042,7 +1053,7 @@ export default function Home() {
                     </div>
                     <div>
                       <h3 className="font-medium">Email</h3>
-                      <p className="text-slate-700 dark:text-slate-300">bhandarirupesh162@gmail.com</p>
+                      <p className="text-slate-700 dark:text-slate-300">mauricio.r.tapia@gmail.com</p>
                     </div>
                   </motion.div>
                 </div>
@@ -1172,7 +1183,7 @@ export default function Home() {
                 </span>
               </Link>
               <p className="text-center text-sm leading-loose text-slate-600 dark:text-slate-400 md:text-left">
-                © 2024 Mauricio Tapia. All rights reserved.
+                © 2026 Mauricio Tapia. All rights reserved.
               </p>
             </div>
             <div className="flex items-center gap-4">
@@ -1183,7 +1194,7 @@ export default function Home() {
               </Button>
               <Button variant="ghost" size="icon" className="rounded-full" asChild>
                 <Link
-                  href="https://www.linkedin.com/in/rupesh-bhandari-5977b525a"
+                  href="https://www.linkedin.com/in/mauricio-tapia-3445b520/"
                   target="_blank"
                   aria-label="LinkedIn"
                 >
